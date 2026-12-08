@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная — Чувашский педагогический колледж им. Н. В. Никольского</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous"> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+    <body>
+        <div class="top-bar">
+            <div class="container d-flex flex-wrap justify-content-between align-items-center">
+                <div>
+                    <span class="top-bar-item"><i class="bi bi-phone"></i> +7 (8352) 62-20-82</span>
+                    <span class="top-bar-item"><i class="bi bi-envelope-fill"></i> chpk@rchuv.ru</span>
+                    <span class="top-bar-item d-none d-md-inline-flex"><i class="bi bi-geo-fill"></i> г. Чебоксары, ул. Никольского, д. 7</span>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#" id="accessibilityToggle" class="small">👁 Версия для слабовидящих</a>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="social-circle" title="ВКонтакте">ВК</a>
+                        <a href="#" class="social-circle" title="Telegram">MAX</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <header class="main-header">
+            <nav class="navbar navbar-expand-lg p-0">
+                <div class="container">
+                    <a href="index.html" class="brand-box">
+                        <div class="brand-logo">
+                            <img src="img/logo.jpg" alt="Логотип">
+                        </div>
+                        <div class="brand-title">Чувашский педагогический колледж им. Н. В. Никольского</div>
+                    </a>
+
+                    <!-- Кнопка-бургер -->
+                    <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Открыть меню">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+                        <ul class="main-nav">
+                            <li><a href="index.html">Главная</a></li>
+                            <li><a href="students.html">Студентам</a></li>
+                            <li><a href="abituriens.html">Абитуриентам</a></li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                                    О колледже
+                                </a>
+                                <ul class="dropdown-menu custom-dropdown">
+                                    <li><a class="dropdown-item" href="#">Сведения об образовательной организации</a></li>
+                                    <li><a class="dropdown-item" href="#">Руководство</a></li>
+                                    <li><a class="dropdown-item" href="#">Деятельность</a></li>
+                                    <li><a class="dropdown-item" href="#">ФП «Профессионалитет»</a></li>
+                                    <li><a class="dropdown-item" href="#">Центр «IT-куб»</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="contacts.html" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Контакты
+                                </a>
+                                <ul class="dropdown-menu custom-dropdown">
+                                    <li><a class="dropdown-item" href="contacts.html">Адреса и телефоны</a></li>
+                                    <li><a class="dropdown-item" href="reception.html">Электронная приёмная</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+           <section class="hero-banner">
+                <!-- Фото на заднем плане (занимает только правую часть баннера) -->
+                <div class="hero-bg-photo" style="background-image: url('img/сщддупу2.png');"></div>
+
+                <div class="container position-relative" style="z-index: 2;">
+                    <div class="row align-items-center">
+                        <div class="col-lg-7">
+                            <h1 class="hero-title">Профессиональное образование.<br>Путь к успеху!</h1>
+                            <p class="hero-subtitle">Чувашский педагогический колледж имени Н. В. Никольского</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- СЕКЦИЯ 1: ГЛАВНЫЕ НОВОСТИ (Сетка по макету: 1 крупная + 3 миниатюры + 3 текстовых блока) -->
+            <section class="section-block">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Главные новости</h2>
+                        <a href="#" class="section-link">Все новости →</a>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-lg-6">
+                            <article class="main-news-card">
+                                <img src="img/photo1.jpg" alt="Республиканский квиз о битве за Москву" class="main-news-bg">                                
+                                <span class="news-date-badge">07.12.2026</span>
+                                <div class="main-news-content">
+                                    <h3 class="main-news-title">Историческая память объединяет: в ЧПК прошел республиканский квиз о битве за Москву</h3>
+                                    <a href="#" class="text-white small fw-semibold">Читать далее →</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-4 col-lg-2 d-flex flex-column justify-content-between gap-3">
+                            <div class="news-thumb-item">
+                                <img src="img/photo2.jpg" alt="Новость 1">
+                            </div>
+                            <div class="news-thumb-item">
+                                <img src="img/photo3.jpg" alt="Новость 2">
+                            </div>
+                            <div class="news-thumb-item">
+                                <img src="img/photo4.jpg" alt="Новость 3">
+                            </div>
+                        </div>
+
+                        <!-- Правая колонка: 3 плашки с текстом -->
+                        <div class="col-8 col-lg-4 d-flex flex-column justify-content-between gap-3">
+                            <a href="#" class="news-text-item">
+                                <span class="date">06.12.2026</span>
+                                <span class="title">Студенты колледжа стали участниками профориентационного форума</span>
+                            </a>
+                            <a href="#" class="news-text-item">
+                                <span class="date">06.12.2026</span>
+                                <span class="title">В колледже прошёл день открытых дверей</span>
+                            </a>
+                            <a href="#" class="news-text-item">
+                                <span class="date">02.12.2026</span>
+                                <span class="title">В ЧПК открылась выставка, посвященная контрнаступлению советских войск под Москвой</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="section-block pt-0">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Актуально</h2>
+                    </div>
+
+                    <!-- Единая сетка карточек (по 4 в ряд на ПК, по 2 на планшете) -->
+                    <div class="row g-3" id="bannersGrid">
+                        <div class="col-6 col-md-4 col-lg-3 banner-item" data-title="министерство просвещения российской федерации">
+                            <a href="#" class="resource-tile">
+                                <img src="img/1.png" alt="Минпросвещения РФ">                            
+                            </a>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 banner-item" data-title="министерство образования чувашской республики">
+                            <a href="#" class="resource-tile">
+                                <img src="img/4.png" alt="Минпросвещения РФ"> 
+                            </a>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 banner-item" data-title="фп профессионалитет">
+                            <a href="#" class="resource-tile">
+                                <img src="img/2.png" alt="Минпросвещения РФ"> 
+                            </a>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 banner-item" data-title="центр цифрового образования it-куб айти куб">
+                            <a href="#" class="resource-tile">
+                                <img src="img/3.png" alt="Минпросвещения РФ"> 
+                            </a>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 banner-item" data-title="госуслуги решаем вместе высказать мнение сообщить о проблеме">
+                            <a href="#" class="resource-tile">
+                                <img src="img/10.jpg" alt="Минпросвещения РФ"> 
+                            </a>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 banner-item" data-title="билет в будущее профориентация">
+                            <a href="#" class="resource-tile">
+                                <img src="img/11.jpg" alt="Минпросвещения РФ"> 
+                            </a>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 banner-item" data-title="образовательная платформа юрайт библиотека">
+                            <a href="#" class="resource-tile">
+                                <img src="img/5.jpg" alt="Минпросвещения РФ"> 
+                            </a>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 banner-item" data-title="психологическая служба телефон доверия">
+                            <a href="#" class="resource-tile">
+                               <img src="img/6.jpg" alt="Минпросвещения РФ"> 
+                            </a>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 banner-item" data-title="мы против террора безопасность">
+                            <a href="#" class="resource-tile">
+                                <img src="img/7.jpg" alt="Минпросвещения РФ"> 
+                            </a>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 banner-item" data-title="осторожно мошенники дропы безопасный интернет">
+                            <a href="#" class="resource-tile">
+                                <img src="img/8.jpg" alt="Минпросвещения РФ"> 
+                            </a>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 banner-item" data-title="противодействие коррупции">
+                            <a href="#" class="resource-tile">
+                                <img src="img/3.png" alt="Минпросвещения РФ"> 
+                            </a>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 banner-item" data-title="независимая оценка качества образования 2026">
+                            <a href="#" class="resource-tile">
+                                <img src="img/9.jpg" alt="Минпросвещения РФ"> 
+                            </a>
+                        </div>
+                        <!-- Копируйте блок <div class="col-6 col-md-4 col-lg-3 banner-item"> для добавления остальных картинок -->
+                    </div>
+                </div>
+            </section>
+            <section class="qr-section">
+                <div class="container">
+                    <div class="row g-4">
+                        <!-- Левый блок QR -->
+                        <div class="col-md-6">
+                            <div class="qr-card">
+                                <div class="qr-box">
+                                    <img src="img/moya-shkola.png" alt="Первый QR-код">
+                                </div>
+                                <div class="qr-info">
+                                    <h4>Госуслуги Моя школа</h4>
+                                    <p>С 1 сентября Чувашия переходит на сервис «Госуслуги Моя школа». Отсканируй QR-код, установи приложение</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Правый блок QR -->
+                        <div class="col-md-6">
+                            <div class="qr-card">
+                                <div class="qr-box">
+                                    <!-- Вставьте сюда картинку второго QR-кода: -->
+                                    <img src="img/qr-kod-dlya-sajta-ocenki-kach.png" alt="QR-код ВКонтакте">
+                                    <span class="qr-placeholder-label"></span>
+                                </div>
+                                <div class="qr-info">
+                                    <h4>Напиши свое мнение</h4>
+                                    <p>Оцени качество предоставления услуг отсканируйте QR-код.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="row align-items-center gy-4">
+                    <div class="col-lg-4">
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="col-lg-4">
+                                <a href="index.html" class="d-flex align-items-center gap-3 text-white text-decoration-none">
+                                    <div class="brand-logo" style="border-color: #FFFFFF;">
+                                        <img src="img/logo.jpg" alt="Логотип">
+                                    </div>
+                                    <div>
+                                        <div class="fw-bold">ЧПК им. Н.В. Никольского</div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <ul class="footer-nav">
+                            <li><a href="index.html">Главная</a></li>
+                            <li><a href="students.html">Студентам</a></li>
+                            <li><a href="applicants.html">Абитуриентам</a></li>
+                            <li><a href="contacts.html">Контакты</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="footer-contacts">
+                            <span class="top-bar-item"><i class="bi bi-phone"></i> +7 (8352) 62-20-82</span>
+                            <span class="top-bar-item"><i class="bi bi-envelope-fill"></i> chpk@rchuv.ru</span>
+                            <span class="top-bar-item d-none d-md-inline-flex"><i class="bi bi-geo-fill"></i> г. Чебоксары, ул. Никольского, д. 7</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom d-flex flex-wrap justify-content-between">
+                    <span>© 2026 ЧПК им. Н. В. Никольского. Все права защищены.</span>
+                    <span>Политика конфиденциальности</span>
+                </div>
+            </div>
+        </footer>
+        <button type="button" 
+                id="btn-back-to-top" 
+                class="btn btn-primary btn-lg rounded-circle shadow position-fixed bottom-0 end-0 m-4 d-none" 
+                style="width: 50px; height: 50px; background-color: #0B2A59; border-color: #FFFFFF; z-index: 1050;"
+                aria-label="Наверх">
+            <i class="bi bi-arrow-up"></i>
+        </button>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+        <script src="main.js"></script>
+    </body>
+</html>
